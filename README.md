@@ -1,14 +1,15 @@
-##Projeto simples de faculdade
+## Projeto simples de faculdade
 
 Esse projeto tem o intuito de praticar a linguagem: 
+
 java
 
 Sera feito um sistema simples de estoque com as seguintes funcionalidade:
 
-Adicionar iten, listar iten e a quantidade e  excluir itens.
+Adicionar iten, listar iten com a quantidade e  excluir itens.
 
 ---------------------------------------------------------------------------
-##Opção 1 – Cadastrar Produto
+## Opção 1 – Cadastrar Produto
 O usuário deverá informar:
 
 Nome do produto
@@ -30,7 +31,8 @@ Produto cadastrado com sucesso!
 
 ---------------------------------------------------------------------------
 
-##Opção 2 – Alterar Estoque
+## Opção 2 – Alterar Estoque.
+
 O usuário deverá informar:
 
 Nome do produto
@@ -61,7 +63,7 @@ Produto não encontrado.
 
 --------------------------------------------------------------------------- 
 
-##Opção 3 – Mostrar Estoque
+## Opção 3 – Mostrar Estoque
 Exibir todos os produtos cadastrados.
 
 Exemplo:
@@ -100,7 +102,7 @@ Total de itens armazenados: 75
 
  ---------------------------------------------------------------------------
 
-##Opção 4 – Sair
+## Opção 4 – Sair
 Encerrar a execução do programa.
 
 Exemplo:
@@ -109,7 +111,7 @@ Sistema encerrado.
 
  ---------------------------------------------------------------------------
 
-##Restrições
+## Restrições
 Não utilizar:
 
 Banco de dados.
@@ -133,7 +135,7 @@ Variáveis
 Critérios de Avaliação
 Critério
 
-##Pontos
+## Pontos
 
 Implementação correta do menu
 
