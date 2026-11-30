@@ -6,7 +6,7 @@ java
 
 Sera feito um sistema simples de estoque com as seguintes funcionalidade:
 
-Adicionar iten, listar iten com a quantidade e  excluir itens.
+Adicionar iten, listar itens com a quantidade, editar quantidade de itens e excluir itens.
 
 ---------------------------------------------------------------------------
 ## Opção 1 – Cadastrar Produto
